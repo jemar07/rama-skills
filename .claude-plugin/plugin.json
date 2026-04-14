@@ -1,0 +1,15 @@
+{
+  "name": "rama-skills",
+  "displayName": "Rama Skills",
+  "description": "Universal skills for Jose's Rama OS projects — design system, brand kit, web/app design, image generation, Stitch, Firecrawl research, and more.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jose",
+    "email": "dev@aulki.com"
+  },
+  "homepage": "https://github.com/jemar07/rama-skills",
+  "repository": "https://github.com/jemar07/rama-skills",
+  "license": "MIT",
+  "keywords": ["design", "brand", "rama", "felix", "ixxa", "hospitality", "ui", "stitch", "firecrawl"],
+  "skills": "./skills/"
+}

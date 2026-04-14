@@ -1,0 +1,14 @@
+{
+  "name": "@jemar07/rama-skills",
+  "version": "1.0.0",
+  "description": "Universal skills for Rama OS projects — design, branding, research, and more.",
+  "type": "module",
+  "main": ".claude-plugin/plugin.json",
+  "keywords": ["claude", "skills", "design", "brand", "rama"],
+  "author": "Jose <dev@aulki.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jemar07/rama-skills.git"
+  }
+}
