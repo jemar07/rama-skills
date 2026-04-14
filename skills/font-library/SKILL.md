@@ -14,10 +14,8 @@ All fonts are licensed via Argitas — do not commit to public repos.
 ## Brand Assignments
 
 ### The Felix
-**Primary display**: `Mistica.otf` — moody, ornate, old-world elegance  
-**Secondary display**: `Paix.otf` — refined, European, quiet confidence  
-**Accent/headlines**: `DeOro.otf` — rich, gilded, timeless  
-**Body**: `Odesa.otf` — legible, sophisticated, slight character  
+**Logo / name lockup**: `Manzanita.otf` — used exclusively for "THE FELIX" wordmark  
+**All text (headings, body, UI)**: `WHITESAGE.otf` — botanical, calm, artisanal  
 
 ### Ixxa Coffee
 **Primary display**: `PaloSanto.otf` — warm, spiritual, handcrafted  
@@ -74,35 +72,44 @@ All fonts are licensed via Argitas — do not commit to public repos.
 ```bash
 # Copy fonts for a project (run from project root)
 mkdir -p public/fonts
-cp ~/Developer/rama-assets/fonts/argitas/Mistica.otf public/fonts/
-cp ~/Developer/rama-assets/fonts/argitas/Paix.otf public/fonts/
-cp ~/Developer/rama-assets/fonts/argitas/DeOro.otf public/fonts/
-cp ~/Developer/rama-assets/fonts/argitas/Odesa.otf public/fonts/
+
+# The Felix
+cp ~/Developer/rama-assets/fonts/argitas/Manzanita.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/argitas/WHITESAGE.otf public/fonts/
+
+# Ixxa Coffee
+cp ~/Developer/rama-assets/fonts/argitas/PaloSanto.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/argitas/Acacia.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/argitas/Sonoma.otf public/fonts/
+
+# Rama OS
+cp ~/Developer/rama-assets/fonts/argitas/Seral.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/argitas/Costa.otf public/fonts/
 ```
 
 ```css
-/* globals.css */
+/* globals.css — The Felix */
 @font-face {
-  font-family: 'Mistica';
-  src: url('/fonts/Mistica.otf') format('opentype');
+  font-family: 'Manzanita';
+  src: url('/fonts/Manzanita.otf') format('opentype');
   font-weight: 400;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Paix';
-  src: url('/fonts/Paix.otf') format('opentype');
+  font-family: 'WhiteSage';
+  src: url('/fonts/WHITESAGE.otf') format('opentype');
   font-weight: 400;
   font-display: swap;
 }
 ```
 
 ```css
-/* CSS variables */
+/* CSS variables — The Felix */
 :root {
-  --font-display: 'Mistica', serif;
-  --font-secondary: 'Paix', serif;
-  --font-body: 'Odesa', serif;
+  --font-logo: 'Manzanita', serif;   /* THE FELIX wordmark only */
+  --font-display: 'WhiteSage', serif; /* all headings */
+  --font-body: 'WhiteSage', serif;    /* all body text */
 }
 ```
 
@@ -112,7 +119,7 @@ cp ~/Developer/rama-assets/fonts/argitas/Odesa.otf public/fonts/
 
 When generating screens with Stitch or prompting for UI designs, reference fonts by name:
 
-- **The Felix**: "Use Mistica for hero headlines, Paix for subheadings, Odesa for body text"
+- **The Felix**: "Use Manzanita for the THE FELIX wordmark/logo only, WhiteSage for all headings and body text"
 - **Ixxa Coffee**: "Use PaloSanto for hero headlines, Acacia for section headers, Sonoma for body"
 - **Rama OS**: "Use Seral for all headings and UI labels, Costa for subheadings"
 
