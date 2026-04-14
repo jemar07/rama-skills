@@ -5,7 +5,7 @@ description: Catalog of all 30 licensed Argitas fonts with personality tags, bra
 
 # Font Library — Rama OS
 
-All fonts are stored at `~/Developer/rama-assets/fonts/argitas/`.
+All fonts are stored at `~/Developer/rama-assets/fonts/coffeman/`.
 For web projects, copy needed fonts to `public/fonts/` in the project directory.
 All fonts are licensed via Argitas — do not commit to public repos.
 
@@ -74,17 +74,17 @@ All fonts are licensed via Argitas — do not commit to public repos.
 mkdir -p public/fonts
 
 # The Felix
-cp ~/Developer/rama-assets/fonts/argitas/Manzanita.otf public/fonts/
-cp ~/Developer/rama-assets/fonts/argitas/WHITESAGE.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/coffeman/Manzanita.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/coffeman/WHITESAGE.otf public/fonts/
 
 # Ixxa Coffee
-cp ~/Developer/rama-assets/fonts/argitas/PaloSanto.otf public/fonts/
-cp ~/Developer/rama-assets/fonts/argitas/Acacia.otf public/fonts/
-cp ~/Developer/rama-assets/fonts/argitas/Sonoma.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/coffeman/PaloSanto.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/coffeman/Acacia.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/coffeman/Sonoma.otf public/fonts/
 
 # Rama OS
-cp ~/Developer/rama-assets/fonts/argitas/Seral.otf public/fonts/
-cp ~/Developer/rama-assets/fonts/argitas/Costa.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/coffeman/Seral.otf public/fonts/
+cp ~/Developer/rama-assets/fonts/coffeman/Costa.otf public/fonts/
 ```
 
 ```css
@@ -127,7 +127,7 @@ When generating screens with Stitch or prompting for UI designs, reference fonts
 
 ## Rules
 
-- Never define fonts locally in a module repo — copy from `~/Developer/rama-assets/fonts/argitas/`
+- Never define fonts locally in a module repo — copy from `~/Developer/rama-assets/fonts/coffeman/`
 - Never commit fonts to public repos — licensed, not redistributable
 - Always use `font-display: swap` for web performance
 - Use `.otf` format — no conversion needed for modern browsers
