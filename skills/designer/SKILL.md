@@ -18,7 +18,7 @@ Before touching any tool or writing any code, answer these four questions:
 3. **Deliverable** — what exactly needs to exist when done?
 4. **Constraints** — existing files to match, dimensions, platform, deadline?
 
-Then load the matching brand profile from `brand-kit` and proceed.
+Then load the matching brand profile from `brand-kit` and font assignments from `font-library` and proceed.
 
 ---
 
@@ -56,28 +56,26 @@ Load the matching sub-skill and follow it. Don't improvise the process.
 
 ---
 
-## Step 4 — Apply brand before any output
+## Step 4 — Apply brand and fonts before any output
 
 Pull from `brand-kit` for the active project:
 - Color tokens → CSS variables, Tailwind config, design decisions
-- Typography direction → font choices, weight, sizing scale
 - Photography/visual style → prompt anchors for any images
 - Voice → copy tone in any text content
+
+Pull from `font-library` for the active project:
+- Use the brand-assigned fonts (Felix → Mistica/Paix/DeOro/Odesa, Ixxa → PaloSanto/Acacia/WHITESAGE/Sonoma, Rama OS → Seral/Costa)
+- For web: copy the correct `.otf` files from `~/Developer/rama-assets/fonts/argitas/` to `public/fonts/`
+- For Stitch/image gen: reference fonts by name in the prompt
+- Never use Inter, Arial, Roboto, or system-ui as a primary font — the library has the right choices
 
 Never use generic colors, system fonts, or neutral aesthetics. Every output should be unmistakably on-brand.
 
 ---
 
-## Step 4 — Quality bar before delivering
+## Step 5 — Quality bar before delivering
 
 Before marking any design task complete:
-
-- [ ] Brand tokens applied — no hardcoded hex values outside of CSS vars
-- [ ] No generic fonts (no Inter, Arial, Roboto, system-ui as primary)
-- [ ] Visual direction matches the brand profile (not just "looks good")
-- [ ] Responsive if it's a web/app deliverable
-- [ ] Images requested match brand photography style
-- [ ] Copy tone matches brand voice
 
 ---
 
@@ -111,8 +109,9 @@ The word "design", a project name, or a visual deliverable will trigger this ski
 
 | Skill | Priority | Use for |
 |-------|----------|---------|
-| `brand-kit` | Always first | Brand colors, fonts, photography style per project |
-| `ui-ux-pro-max` | Always second | Industry rules, anti-patterns, accessibility, style library |
+| `brand-kit` | Always first | Brand colors, photography style, voice per project |
+| `font-library` | Always second | Licensed Argitas fonts — brand assignments, web setup, prompt language |
+| `ui-ux-pro-max` | Always third | Industry rules, anti-patterns, accessibility, style library |
 | `web-design` | As needed | Websites, landing pages, marketing pages |
 | `app-design` | As needed | App UI, dashboards, mobile screens |
 | `stitch` | As needed | AI-generated UI screens, prototypes, HTML export |
